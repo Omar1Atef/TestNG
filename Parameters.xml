@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Parameters Suites">
+    <parameter name="username" value="admin"/>
+    <parameter name="password" value="admin"/>
+    <test name="Parameters Test">
+        <classes>
+            <class name="TestNG.ParametersTest"/>
+        </classes>
+    </test>
+</suite>

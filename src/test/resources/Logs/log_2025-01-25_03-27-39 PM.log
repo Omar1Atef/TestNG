@@ -1,0 +1,5 @@
+[INFO] 25-01-2025 15:27:39 [main] [TestNG.LogsTest.inValidLogInTestCase(LogsTest.java:31)] - Test Case Started
+[INFO] 25-01-2025 15:27:39 [main] [TestNG.LogsTest.inValidLogInTestCase(LogsTest.java:31)] - admin is entered in username field
+[INFO] 25-01-2025 15:27:39 [main] [TestNG.LogsTest.inValidLogInTestCase(LogsTest.java:31)] - admin is entered in password field
+[INFO] 25-01-2025 15:27:39 [main] [TestNG.LogsTest.inValidLogInTestCase(LogsTest.java:31)] - Sign in Button is clicked
+[WARN] 25-01-2025 15:27:40 [main] [TestNG.LogsTest.inValidLogInTestCase(LogsTest.java:31)] - Value : false

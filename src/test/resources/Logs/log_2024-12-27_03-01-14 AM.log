@@ -1,0 +1,4 @@
+[INFO] 27-12-2024 03:01:28 [main] [TestNG.LogsTest] - Test Case Started
+[INFO] 27-12-2024 03:01:28 [main] [TestNG.LogsTest] - admin is entered in username field
+[INFO] 27-12-2024 03:01:28 [main] [TestNG.LogsTest] - admin is entered in password field
+[INFO] 27-12-2024 03:01:29 [main] [TestNG.LogsTest] - Sign in Button is clicked
